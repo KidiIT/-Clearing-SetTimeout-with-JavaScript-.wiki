@@ -1,0 +1,1 @@
+https://github.com/KidiIT/-Clearing-SetTimeout-with-JavaScript-/blob/main/time.js
