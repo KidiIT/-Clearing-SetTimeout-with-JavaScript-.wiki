@@ -1,1 +1,1 @@
-<h1>KDI'S TECH Wiki web page</h1>
+<h1>KIDI'S TECH Wiki web page</h1>
